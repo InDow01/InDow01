@@ -1,22 +1,28 @@
-<a href="https://www.gitanimals.org/en_US?utm_medium=image&utm_source=InDow01&utm_content=farm">
-<img
-  src="https://render.gitanimals.org/farms/InDow01"
-  width="600"
-  height="300"
-/>
-</a>
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F7F7F7&background=2D2D2D00&center=true&vCenter=true&width=435&lines=SK+Shieldus+Rookies+26th;Web+Vulnerability+Assessment;Backend+Developer+(Java%2FSpring);Aspiring+Security+Specialist" alt="Typing SVG" />
+</div>
 
-<!--
-**InDow01/InDow01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👨‍💻 About Me
 
-Here are some ideas to get you started:
+```bash
+$ whoami
+> Name: ChangAn Choi
+> Role: Security Researcher & Backend Developer
+> Education: SK Shieldus Rookies 26th (Cloud Security)
+> Goal: To protect systems from logic flaws and unknown threats.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack & Tools
+
+**Backend & Infrastructure**
+<img src="[https://img.shields.io/badge/Java-007396?style=flat-square&logo=Java&logoColor=white](https://img.shields.io/badge/Java-007396?style=flat-square&logo=Java&logoColor=white)"/> <img src="[https://img.shields.io/badge/Spring](https://img.shields.io/badge/Spring) Boot-6DB33F?style=flat-square&logo=Spring&logoColor=white"/> <img src="[https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=Oracle&logoColor=white](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=Oracle&logoColor=white)"/>
+<img src="[https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=Amazon](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=Amazon) AWS&logoColor=white"/> <img src="[https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=Ubuntu&logoColor=white](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=Ubuntu&logoColor=white)"/> <img src="[https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=Linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=Linux&logoColor=black)"/>
+
+**Security & Tools**
+<img src="[https://img.shields.io/badge/Burp](https://img.shields.io/badge/Burp) Suite-FF6633?style=flat-square&logo=Burp Suite&logoColor=white"/> <img src="[https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=Wireshark&logoColor=white](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=Wireshark&logoColor=white)"/> <img src="[https://img.shields.io/badge/Metasploit-1B6AC6?style=flat-square&logo=Metasploit&logoColor=white](https://img.shields.io/badge/Metasploit-1B6AC6?style=flat-square&logo=Metasploit&logoColor=white)"/>
+
+### 📈 GitHub Stats
+
+<div align="center">
+  <img src="[https://github-readme-stats.vercel.app/api?username=](https://github-readme-stats.vercel.app/api?username=)[네깃허브ID]&show_icons=true&theme=radical&hide_border=true" />
+  <img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=](https://github-readme-stats.vercel.app/api/top-langs/?username=)[네깃허브ID]&layout=compact&theme=radical&hide_border=true" />
+</div>
